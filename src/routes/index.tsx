@@ -11,6 +11,10 @@ import { Button } from "@/components/ui/button";
 import { experiences, projects, technologies } from "@/data/portfolio";
 import { fetchMediumArticles, type MediumArticle } from "@/lib/medium";
 
+import cateMovementAnimation from "@/assets/animations/cat-movement.svg";
+import loaderCatAnimation from "@/assets/animations/loader-cat.svg";
+import catPlayingAnimation from "@/assets/animations/cat-playing-animation.svg";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -213,7 +217,28 @@ function Portfolio() {
 
         <section id="about" data-stack-panel className="stack-panel stack-about relative z-20 px-5 py-24 sm:px-8 sm:py-32">
           <div data-stack-inner className="mx-auto max-w-6xl">
-            <div data-reveal className="mb-12 grid gap-7 lg:grid-cols-[0.8fr_1.2fr] lg:items-end"><div><p className="mb-3 flex items-center gap-2 text-sm font-semibold text-muted-foreground"><Sparkles className="size-4" /> About me</p><h2 className="text-4xl font-semibold leading-tight sm:text-6xl">The person behind the code.</h2></div><p className="max-w-2xl text-xl leading-8 text-muted-foreground">I enjoy solving complex problems through clean, efficient, and maintainable code.</p></div>
+            <div data-reveal className="mb-12 grid gap-7 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+              <div>
+                <p className="mb-3 flex items-center gap-2 text-sm font-semibold text-muted-foreground">
+                  <Sparkles className="size-4" /> 
+                  About me
+                </p>
+                <h2 className="text-4xl font-semibold leading-tight sm:text-6xl">
+                  The person behind the code.
+                </h2>
+              </div>
+              <div className="flex justify-between">
+                <p className="max-w-2xl text-xl leading-8 text-muted-foreground">
+                  I enjoy solving complex problems through clean, efficient, and maintainable code.
+                </p>
+                <img
+                  src={loaderCatAnimation}
+                  alt="Loading animation"
+                  width={150}
+                  height={150}
+                />
+              </div>
+            </div>
             <div className="about-board grid gap-4 lg:grid-cols-12">
               <div data-reveal className="relative overflow-hidden rounded-[var(--radius)] bg-muted lg:col-span-4 lg:row-span-2"><img src={portraitImage} alt="Portrait placeholder for Ayu Widya Agata" loading="lazy" width={1024} height={1280} className="aspect-[4/5] h-full w-full object-cover" /><div className="absolute inset-x-4 bottom-4 rounded-[calc(var(--radius)-0.4rem)] bg-background/85 p-4 text-center backdrop-blur-xl"><p className="font-semibold">Ayu Widya Agata</p><p className="mt-1 text-xs text-muted-foreground">Software Engineer · Surabaya</p></div></div>
               <div data-reveal className="rounded-[var(--radius)] border border-border bg-card p-6 lg:col-span-8"><p className="text-xs font-bold uppercase text-muted-foreground">My principle</p><p className="mt-4 text-2xl font-semibold leading-9">Great engineering turns complexity into simplicity.</p></div>
@@ -270,7 +295,23 @@ function Portfolio() {
 
         <section id="experience" data-stack-panel className="stack-panel stack-experience relative z-30 border-y border-border px-5 py-24 sm:px-8 sm:py-32">
           <div data-stack-inner className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-[0.8fr_1.2fr]">
-            <div data-reveal className="lg:sticky lg:top-32 lg:self-start"><p className="text-sm font-semibold text-muted-foreground">Experience</p><h2 className="mt-4 text-4xl font-semibold leading-tight sm:text-6xl">A practiced way of building well.</h2><p className="mt-6 max-w-md leading-7 text-muted-foreground">From input and context to reliable output, every role sharpened how I turn product direction into working software.</p></div>
+            <div data-reveal className="lg:sticky lg:top-32 lg:self-start">
+              <p className="text-sm font-semibold text-muted-foreground">Experience</p>
+              <h2 className="mt-4 text-4xl font-semibold leading-tight sm:text-6xl">
+                A practiced way of building well.
+              </h2>
+              <p className="mt-6 max-w-md leading-7 text-muted-foreground">
+                From input and context to reliable output, every role sharpened how I turn product direction into working software.
+              </p>
+              <div className="mt-6 flex-wrap">
+                <img
+                  src={catPlayingAnimation}
+                  alt="Loading animation"
+                  width={200}
+                  height={200}
+                />
+              </div>
+            </div>
             <div className="experience-line relative space-y-5">{experiences.map((experience, index) => <article data-reveal key={experience.period} className="experience-card relative rounded-[var(--radius)] border border-border bg-background p-6 sm:p-8"><span className="absolute -left-[2.08rem] top-9 hidden size-3 rounded-full border-4 border-card bg-primary lg:block" /><div className="flex flex-col justify-between gap-3 sm:flex-row"><div><p className="text-xs font-bold text-primary">{String(index + 1).padStart(2, "0")}</p><h3 className="mt-3 text-2xl font-semibold">{experience.role}</h3><p className="mt-1 text-sm font-semibold text-muted-foreground">{experience.company}</p></div><p className="text-sm font-semibold text-muted-foreground">{experience.period}</p></div><p className="mt-5 max-w-xl leading-7 text-muted-foreground">{experience.detail}</p></article>)}</div>
           </div>
         </section>

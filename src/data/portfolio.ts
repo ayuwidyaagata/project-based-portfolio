@@ -1,12 +1,12 @@
-import babloomImage from "@/assets/babloom-text-editor.png";
-import cognifyImage from "@/assets/cognify-resume-analyzer.png";
+import babloomImage from "@/assets/babloom.png";
+import cognifyImage from "@/assets/cognify.png";
 import kanadojoImage from "@/assets/kanadojo.png";
 import klabsImage from "@/assets/klabs.png";
 import macosPortfolioImage from "@/assets/macos-style-portfolio.png";
-import mooveinImage from "@/assets/moovein-animation.png";
+import mooveinImage from "@/assets/moovein.png";
 import npmxImage from "@/assets/npmx.png";
 import tesseraImage from "@/assets/tessera.png";
-import vropperImage from "@/assets/vropper-image-cropper.png";
+import vropperImage from "@/assets/vropper.png";
 
 export type Project = {
   id: string;
