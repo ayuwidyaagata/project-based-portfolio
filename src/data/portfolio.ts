@@ -191,6 +191,12 @@ export const experiences = [
     company: "PT Disty Teknologi (Indonesia)",
     detail: "Engineered hospital information system modules using PHP (CodeIgniter), JavaScript, and Digital Imaging and Communications in Medicine (DICOM), notably a radiology and nutrition management system that significantly improved medical staff workflows.",
   },
+  {
+    period: "Aug 2021 – Dec 2021",
+    role: "Data and AI Apprentice",
+    company: "Microsoft (Indonesia)",
+    detail: "Explored Data and Artificial Intelligence through Microsoft's technology ecosystem, covering data management, cloud computing, and Azure fundamentals. Delivered presentations on data management, completed Microsoft Azure certifications, and developed a capstone project applying clustering techniques to analyze COVID-19 patterns across provinces in Indonesia.",
+  },
 ];
 
 export const technologies = [

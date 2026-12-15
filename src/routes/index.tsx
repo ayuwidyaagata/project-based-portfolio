@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Download, ExternalLink, Github, Linkedin, Mail, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Briefcase, BriefcaseBusiness, Download, ExternalLink, Github, Linkedin, Mail, Sparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
@@ -240,7 +240,7 @@ function Portfolio() {
               </div>
             </div>
             <div className="about-board grid gap-4 lg:grid-cols-12">
-              <div data-reveal className="relative overflow-hidden rounded-[var(--radius)] bg-muted lg:col-span-4 lg:row-span-2"><img src={portraitImage} alt="Portrait placeholder for Ayu Widya Agata" loading="lazy" width={1024} height={1280} className="aspect-[4/5] h-full w-full object-cover" /><div className="absolute inset-x-4 bottom-4 rounded-[calc(var(--radius)-0.4rem)] bg-background/85 p-4 text-center backdrop-blur-xl"><p className="font-semibold">Ayu Widya Agata</p><p className="mt-1 text-xs text-muted-foreground">Software Engineer · Surabaya</p></div></div>
+              <div data-reveal className="relative overflow-hidden rounded-[var(--radius)] bg-muted lg:col-span-4 lg:row-span-2"><img src={portraitImage} alt="Portrait placeholder for Ayu Widya Agata" loading="lazy" width={1024} height={1280} className="aspect-[4/5] h-full w-full object-cover" /><div className="absolute inset-x-4 bottom-4 rounded-[calc(var(--radius)-0.4rem)] bg-background/85 p-4 text-center backdrop-blur-xl"><p className="font-semibold">Ayu Widya Agata</p><p className="mt-1 text-xs text-muted-foreground">Software Engineer</p></div></div>
               <div data-reveal className="rounded-[var(--radius)] border border-border bg-card p-6 lg:col-span-8"><p className="text-xs font-bold uppercase text-muted-foreground">My principle</p><p className="mt-4 text-2xl font-semibold leading-9">Great engineering turns complexity into simplicity.</p></div>
               <div data-reveal className="about-warm rounded-[var(--radius)] border border-border p-6 lg:col-span-4"><p className="text-sm font-semibold">What I solve</p><ul className="mt-5 space-y-4 text-sm leading-6 text-muted-foreground"><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-chart-1" />Dense workflows that need a clearer path.</li><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-chart-1" />Visual systems that struggle to scale.</li><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-chart-1" />Fragmented systems that need better structure.</li><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-chart-1" />Technical challenges that require thoughtful trade-offs.</li></ul></div>
               <div data-reveal className="rounded-[var(--radius)] bg-primary p-6 text-primary-foreground lg:col-span-4"><p className="text-sm font-semibold">What I optimise</p><ul className="mt-5 space-y-4 text-sm leading-6 text-primary-foreground/80"><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-accent" />Fast, accessible product experiences.</li><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-accent" />Clean, maintainable, and reusable code.</li><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-accent" />Scalable architecture and system design.</li><li className="flex gap-1"><span className="mt-2 size-2 shrink-0 rounded-full bg-accent" />Consistent execution across teams.</li></ul></div>
@@ -296,7 +296,7 @@ function Portfolio() {
         <section id="experience" data-stack-panel className="stack-panel stack-experience relative z-30 border-y border-border px-5 py-24 sm:px-8 sm:py-32">
           <div data-stack-inner className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-[0.8fr_1.2fr]">
             <div data-reveal className="lg:sticky lg:top-32 lg:self-start">
-              <p className="text-sm font-semibold text-muted-foreground">Experience</p>
+              <p className="flex items-center gap-2 text-sm font-semibold text-muted-foreground"><Briefcase className="size-4" /> Experience</p>
               <h2 className="mt-4 text-4xl font-semibold leading-tight sm:text-6xl">
                 A practiced way of building well.
               </h2>
@@ -355,7 +355,44 @@ function Portfolio() {
           </div>
         </section>
 
-        <footer ref={footerRef} id="contact" className="stack-footer relative z-50 overflow-hidden bg-foreground px-5 py-24 text-background sm:px-8 sm:py-32"><div className="pointer-events-none absolute inset-x-0 top-8 overflow-hidden whitespace-nowrap opacity-[0.08]"><p data-footer-word className="display-type text-[10rem] italic leading-none sm:text-[18rem]">Let’s create · Let’s create ·</p></div><div data-footer-content className="relative mx-auto max-w-6xl text-center"><p className="text-sm font-semibold text-background/60">Have an interesting problem?</p><h2 className="mx-auto mt-5 max-w-4xl text-balance text-5xl font-semibold leading-[1.03] sm:text-8xl">Let’s make something people love to use.</h2><Button asChild variant="glass" size="lg" className="mt-10 border-background/20 bg-background text-foreground"><a href="mailto:ayuwagata@gmail.com">Start a conversation <Mail /></a></Button><div className="mt-24 flex flex-col items-center justify-between gap-6 border-t border-background/20 pt-7 sm:flex-row"><p className="text-sm text-background/60">© 2026 Ayu Widya Agata · Surabaya, Indonesia</p><div className="flex gap-2"><Button asChild variant="glass" size="icon"><a href="https://github.com/ayuwidyaagata" target="_blank" rel="noreferrer" aria-label="GitHub"><Github /></a></Button><Button asChild variant="glass" size="icon"><a href="https://www.linkedin.com/in/ayuwidyaagata" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin /></a></Button><Button asChild variant="glass" size="icon"><a href="mailto:ayuwagata@gmail.com" aria-label="Email"><Mail /></a></Button></div></div></div></footer>
+        <footer ref={footerRef} id="contact" className="stack-footer relative z-50 overflow-hidden bg-foreground px-5 py-24 text-background sm:px-8 sm:py-32">
+          <div className="pointer-events-none absolute inset-x-0 top-8 overflow-hidden whitespace-nowrap opacity-[0.08]">
+            <p data-footer-word className="display-type text-[10rem] italic leading-none sm:text-[18rem]">
+              Let’s create · Let’s create ·
+            </p>
+          </div>
+          <div data-footer-content className="relative mx-auto max-w-6xl text-center">
+            <p className="text-sm font-semibold text-background/60">
+              Have an interesting problem?
+            </p>
+            <h2 className="mx-auto mt-5 max-w-4xl text-balance text-5xl font-semibold leading-[1.03] sm:text-8xl">
+              Let’s make something people love to use.
+            </h2>
+            <Button asChild variant="glass" size="lg" className="mt-10 border-background/20 bg-background text-foreground">
+              <a href="mailto:ayuwagata@gmail.com">Start a conversation <Mail />
+              </a>
+            </Button>
+            <div className="mt-24 flex flex-col items-center justify-between gap-6 border-t border-background/20 pt-7 sm:flex-row">
+              <p className="text-sm text-background/60">
+                © {new Date().getFullYear()} Ayu Widya Agata · Surabaya, Indonesia
+              </p>
+              <div className="flex gap-2">
+                <Button asChild variant="glass" size="icon">
+                  <a href="https://github.com/ayuwidyaagata" target="_blank" rel="noreferrer" aria-label="GitHub"><Github />
+                  </a>
+                </Button>
+                <Button asChild variant="glass" size="icon">
+                  <a href="https://www.linkedin.com/in/ayuwidyaagata" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin />
+                  </a>
+                </Button>
+                <Button asChild variant="glass" size="icon">
+                  <a href="mailto:ayuwagata@gmail.com" aria-label="Email"><Mail />
+                  </a>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </footer>
       </main>
     </div>
   );
